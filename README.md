@@ -9,6 +9,33 @@ The objective is to build a simulated corporate network environment with central
 
 The project covers infrastructure deployment, network configuration, domain controller implementation, directory services, testing, troubleshooting, and lessons learned.
 
+## Business Requirements and Infrastructure Design
+
+### Business Scenario
+
+The environment demonstrates how an IT administrator can establish and manage a Windows-based corporate domain using Active Directory Domain Services.
+
+### Business Requirements
+
+The simulated organization requires:
+
+- Centralized employee account and identity management.
+- Secure authentication through an Active Directory domain.
+- Department-based organizational structures.
+- Security groups for managing user access.
+- Centralized workstation configuration through Group Policy.
+- DNS services for domain name resolution.
+- Domain-connected workstations for employee access.
+- Administrative automation and infrastructure validation.
+
+### Infrastructure Design
+
+The initial infrastructure consists of a Windows Server 2022 virtual machine deployed in Oracle VirtualBox and configured as the organization's Domain Controller.
+
+The server hosts Active Directory Domain Services and DNS for the corporate domain `corp.example.com`.
+
+A Windows 11 client workstation will be introduced in a later implementation phase to demonstrate domain integration and employee authentication.
+
 ## Project Objectives
 
 - Deploy and configure Windows Server 2022.
