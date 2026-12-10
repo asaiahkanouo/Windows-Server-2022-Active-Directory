@@ -1,8 +1,7 @@
 
 # Windows Server 2022 & Active Directory Infrastructure
-
+![Windows Server 2022 and Active Directory](<Active-Directory and VirtualBox.png>)
 ## Project Overview
-
 This project focuses on designing and implementing a corporate IT infrastructure using Windows Server 2022 and Oracle VirtualBox.
 
 The objective is to build a simulated corporate network environment with centralized identity and access management using Active Directory Domain Services (AD DS), DNS, and Windows Server administration technologies.
